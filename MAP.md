@@ -1,10 +1,10 @@
 ---
-map_of: C:\Users\Aarush\Code\lyricfind
+map_of: C:\Users\Aarush\Code\apps\lyricfind
 generated: 2026-11-26
 fingerprint: bf79ce103100
 ---
 # Map: lyricfind
-Rows may be stale; verify with ls. Refresh: python C:/Users/Aarush/Code/Orchestration/maps.py build "C:\Users\Aarush\Code\lyricfind"
+Rows may be stale; verify with ls. Refresh: python C:/Users/Aarush/Code/Orchestration/maps.py build "C:\Users\Aarush\Code\apps\lyricfind"
 
 | path | purpose | state | enter |
 |---|---|---|---|
