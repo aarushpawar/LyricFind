@@ -1,22 +1,15 @@
----
-map_of: C:\Users\Aarush\Code\apps\lyricfind
-generated: 2026-11-26
-fingerprint: bf79ce103100
----
-# Map: lyricfind
-Rows may be stale; verify with ls. Refresh: python C:/Users/Aarush/Code/Orchestration/maps.py build "C:\Users\Aarush\Code\apps\lyricfind"
+﻿# Map: lyricfind
 
-| path | purpose | state | enter |
-|---|---|---|---|
-| docs/ | ? | dir · 1 entries · 2026-11-25 |  |
-| public/ | ? | dir · 1 entries · 2026-07-09 |  |
-| scripts/ | ? | dir · 1 entries · 2026-11-25 |  |
-| src/ | ? | dir · 9 entries · 2026-07-10 |  |
-| test-results/ | ? | dir · 2 entries · 2026-11-25 |  |
-| tests/ | ? | dir · 1 entries · 2026-07-09 |  |
-| worker/ | LyricFind recognition Worker | dir · 11 entries · 2026-11-25 | README.md |
+Paths are relative to this repository; no external map generator is required.
 
-<!-- notes -->
-## Routes
+| Path | Purpose | Entry point |
+| --- | --- | --- |
+| src/ | React UI, capture, fingerprinting, lyrics and timing | src/App.tsx |
+| public/ | Browser AudioWorklet | public/audio-capture-worklet.js |
+| worker/ | Recognition Cloudflare Worker | worker/README.md |
+| tests/e2e/ | Mocked browser scenarios | tests/e2e/app.spec.ts |
+| scripts/ | Offline screenshot capture | scripts/record-demo.mjs |
+| docs/ | Demo assets | docs/demo-matched.png |
+| .github/workflows/ | Checks and deployment | .github/workflows/ci.yml |
 
-## Don't walk
+Generated folders (`node_modules/`, `dist/`, `test-results/`, `playwright-report/`) are ignored.

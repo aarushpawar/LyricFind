@@ -12,8 +12,8 @@ must never be sent to this service.
   the local Vite origins configured in `ALLOWED_ORIGINS`.
 
 Valid recognition requests require an allowed `Origin` and Cloudflare's
-server-supplied `CF-Connecting-IP`. Separate native bindings enforce 10 requests
-per minute for both that IP and the persistent client UUID. UUID rotation cannot
+server-supplied `CF-Connecting-IP`. Separate native bindings enforce the limits
+configured in `wrangler.jsonc` for both that IP and the persistent client UUID. UUID rotation cannot
 bypass the IP limit; visitors behind one public IP share its allowance. Both
 bindings intentionally run only after payload validation.
 
