@@ -1,5 +1,14 @@
 import { expect, test, type Page } from '@playwright/test'
 
+test.beforeEach(async ({ context }) => {
+  // Service fixtures registered on the page take precedence over this fallback.
+  // Block unmatched service requests instead of reaching a real API.
+  await context.route('**/*', (route) => {
+    if (new URL(route.request().url()).hostname === '127.0.0.1') return route.continue()
+    return route.abort()
+  })
+})
+
 const match = (id: string, title: string, offset = 0) => ({
   status: 'match',
   track: { id, title, artist: 'The Testers', album: 'Browser Sessions', isrc: `USAAA260000${id}` },
