@@ -244,6 +244,9 @@ export default function App() {
   }, [scan])
 
   useEffect(() => () => {
+    // Strict Mode rehearses mount/cleanup before mounting again in development.
+    // Permit that second mount to restart the capture invalidated below.
+    autoAttemptedRef.current = false
     scanEpochRef.current += 1
     scanAbortRef.current?.abort()
     lyricsAbortRef.current?.abort()
